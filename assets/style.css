@@ -1,0 +1,69 @@
+section.stMain .block-container {
+  padding-top: 2rem;
+  padding-bottom: 1rem;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.st-key-cpu-ram-section > * {
+  display: flex;
+  justify-content: center;
+}
+
+.st-key-cpu-ram-section > * > * {
+  display: flex;
+  flex-direction: row;
+}
+
+.st-key-cpu-metric-container,
+.st-key-ram-metric-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.st-key-column1 > div,
+.st-key-column2 > div,
+.st-key-column3 > div {
+  display: flex;
+  justify-content: center;
+}
+
+.st-key-drives-title > div. .st-key-interfaces-title > div {
+  display: flex;
+  justify-content: center;
+}
+
+.st-key-column2 > * > * {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+  gap: 16px;
+}
+
+.st-key-column2 > * > * > * > * > * {
+  display: flex;
+  justify-content: center;
+}
+
+.st-key-column3 > * {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+  gap: 16px;
+}
+
+.st-key-interfaces_list > div > div {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+  gap: 16px;
+}
+
+.st-key-interfaces_list > div > div > div {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 200px;
+  padding: 20px;
+  background-color: lightskyblue;
+  border-radius: 10px;
+}
